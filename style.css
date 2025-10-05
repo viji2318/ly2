@@ -1,0 +1,38 @@
+*
+{
+    margin: 0px;
+    padding: 0px;
+}
+.container
+{
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    grid-template-rows: 100px 300px 200px 100px;
+    height: 400px;
+    width: 800px;
+    }
+    .header
+    {
+        background-color: orange;
+        grid-column: ;
+        margin: 10px;
+    }
+    
+    .main
+    {
+        background-color: greenyellow;
+        grid-column: ;
+    }
+    .nav
+    {
+      background-color: blue;
+      grid-row: 3;
+      width: 250px;
+      margin: 5px;
+    }
+    .footer
+    {
+        background-color: grey;
+        grid-row: 4;
+        margin: 10px;
+    }
